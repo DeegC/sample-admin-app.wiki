@@ -20,3 +20,7 @@ The Domain specifies the data type for the Id attribute.  The GeneratedKey is a 
 Your ERD will now look like this:
 
 ![AfterProfessorId](after-prof-id.png?raw=true)
+
+Now lets add a name for the professor.  For simplicity we'll have a single name (instead of first and last).  Create an attribute and set the same values as before but this time include a length:
+
+![ProfessorName](prof-name.png?raw=true)
