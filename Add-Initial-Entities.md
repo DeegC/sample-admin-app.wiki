@@ -24,3 +24,7 @@ Your ERD will now look like this:
 Now lets add a name for the professor.  For simplicity we'll have a single name (instead of first and last).  Create an attribute and set the same values as before but this time include a length:
 
 ![ProfessorName](prof-name.png?raw=true)
+
+Now your ERD will look like this:
+
+![AfterProfessorName](after-prof-name.png?raw=true)
