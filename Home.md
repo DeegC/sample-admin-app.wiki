@@ -5,3 +5,4 @@ The sample-admin-app repository contains a tutorial for learning how to write an
     git clone git@github.com:DeegC/sample-admin-app.git
 
 Tutorial:
+[Simplest Project](Simplest Project)
