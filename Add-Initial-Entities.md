@@ -1,8 +1,8 @@
-# Add entities
+# Create Professor and Student entities
 We will start adding some entities and attributes to the ERD.  At the end we will finish up the ERD by checking out a branch with all the entities and attributes filled out.
 
 ## Create the Professor entity
-You can either rename the starting entity or create a new one.  To create a new entity, left-click the mouse on the ERD and draw a box. A window will pop up asking you to name it:
+You can either rename the starting entity or create a new one.  To create a new entity, left-click the mouse on the ERD and draw a box. A window will pop up asking you to name the entity:
 
 ![CreateProfessor](create-professor-entity.png?raw=true)
 
@@ -28,3 +28,15 @@ Now lets add a name for the professor.  For simplicity we'll have a single name 
 Now your ERD will look like this:
 
 ![AfterProfessorName](after-prof-name.png?raw=true)
+
+# Create the Student entity
+The easiest to create a new entity is to copy an existing entity.  This will create a new entity and copy the attributes.  Right-click on Professor and select "Copy...".  Change the name of the new entity to "Student".  You'll now have two entities in your ERD with Id and Name attributes:
+
+![](student-created.png?raw=true)
+
+In our application professors advise students.  To support this we will create a relationship between Professor and Student.  A professor can advise many students but a student can have only one adviser so we want to create a one-to-many relationship.  To create a relationship left-click-and-hold inside the Professor entity and draw a line to the Student entity.  Double-click on the resulting connection to edit the relationship's properties.  Change the name of the relationships and set the minimum cardinality of the Student-Professor direction to 0-1 from 1-1.
+
+![](prof-stud-relationship.png?raw=true)
+
+
+![](after-prof-stud-relationship.png?raw=true)
