@@ -14,9 +14,11 @@ Now add the Student relationship.
 The LOD now looks like this:
 ![](prof-lod-after-student.png?raw=true)
 
+![](prof-lod-after-student.png?raw=true)
+
 Rename the Student entity to "Advisee" by double-clicking on the Student.
 
 ![](prof-lod-after-advisee.png?raw=true)
 
-![](prof-lod-full.png?raw=true)
+![](prof-save-with-db.png?raw=true)
 
